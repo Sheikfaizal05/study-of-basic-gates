@@ -78,7 +78,7 @@ endmodule
 
 Program for logic gates and verify its truth table in quartus using Verilog programming
 
- Developed by: RegisterNumber: 212223233001
+ Developed by: RegisterNumber: 212224240151
  
 **Logic symbol & Truthtable**
 
